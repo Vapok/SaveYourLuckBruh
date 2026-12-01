@@ -1,11 +1,11 @@
 {
   "name": "SaveYourLuckBruh",
-  "version_number": "1.1.4",
+  "version_number": "1.1.5",
   "website_url": "https://github.com/Vapok/SaveYourLuckBruh",
   "description": "Persists vanilla Valheim bad luck protection across game sessions and world transitions.",
   "dependencies": [
     "denikson-BepInExPack_Valheim-5.4.2360",
-    "ValheimModding-Jotunn-2.30.2",
+    "ValheimModding-Jotunn-2.30.3",
     "ValheimModding-YamlDotNet-16.3.1"
   ]
 }
